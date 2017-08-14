@@ -16,7 +16,7 @@ json: {"email": "some email"}
 
 Метод: POST
 
-url: api/auth2/password/reset/confirm/
+url: /api/auth2/password/reset/confirm/
 
 json: {
   "uid": "some string",
